@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medquik Solutions - Billing Analytics</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 (Local) -->
+    <link rel="stylesheet" href="assets/vendor/fonts/css/all.min.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <!-- Sidebar -->
+        <aside id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <img src="assets/images/medquick-logo.png" alt="Logo" class="logo-img">
+                </div>
+            </div>
+
+            <div class="sidebar-content">
+                <div class="menu-group">
+                    <p class="menu-label">Main Menu</p>
+                    <ul class="menu-list">
+                        <li class="active">
+                            <a href="#"><i class="fa-solid fa-chart-line"></i> <span>Dashboard</span></a>
+                        </li>
+                        <li>
+                            <a href="#"><i class="fa-regular fa-calendar"></i> <span>Visits</span> <span
+                                    class="badge">234</span></a>
+
+                        </li>
+                        <li>
+                            <a href="#"><i class="fa-solid fa-dollar-sign"></i> <span>Charges</span> <span
+                                    class="badge">234</span></a>
+
+                        </li>
+                        <li>
+                            <a href="#"><i class="fa-regular fa-credit-card"></i> <span>Payments</span> <span
+                                    class="badge">234</span></a>
+
+                        </li>
+                        <li>
+                            <a href="#"><i class="fa-regular fa-file-lines"></i> <span>Accounts Receivable</span></a>
+                        </li>
+                        <li>
+                            <a href="#"><i class="fa-solid fa-ban"></i> <span>Rejections</span></a>
+                        </li>
+                        <li>
+                            <a href="#"><i class="fa-solid fa-circle-xmark"></i> <span>Denails</span></a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="menu-group mt-auto">
+                    <p class="menu-label">Communication</p>
+                    <ul class="menu-list">
+                        <li>
+                            <a href="#"><i class="fa-regular fa-message"></i> <span>Messages</span> <span
+                                    class="badge badge-red">5</span></a>
+                        </li>
+                        <li>
+                            <a href="#"><i class="fa-regular fa-bell"></i> <span>Notifications</span> <span
+                                    class="badge badge-red">5</span></a>
+                        </li>
+                        <li>
+                            <a href="#"><i class="fa-solid fa-user-group"></i> <span>Patient Follow-ups</span></a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="menu-group pb-4">
+                    <ul class="menu-list border-top pt-3">
+                        <li>
+                            <a href="#"><i class="fa-solid fa-gear"></i> <span>Settings</span></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-header">
+                <div class="header-left">
+                    <button class="hamburger-btn">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search patients, Providers, Insurance...">
+                    </div>
+                </div>
+                <div class="header-right">
+                    <div class="notification-trigger">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="dot">3</span>
+                    </div>
+                    <div class="user-profile">
+                        <div class="user-avatar">
+                            <img src="assets/images/Container.png" alt="User">
+                        </div>
+                        <div class="user-info">
+                            <span class="name">Mr.Name <i class="fa-solid fa-chevron-down"></i></span>
+                            <span class="designation">Designation</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="content-body">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h1 class="page-title">Billing Analytics</h1>
+                    <div class="header-actions">
+                        <div class="btn-group filter-group">
+                            <button class="toggle-btn">D</button>
+                            <button class="toggle-btn active">W</button>
+                            <button class="toggle-btn">M</button>
+                        </div>
+                        <button class="btn btn-filter"><i class="bi bi-filter"></i> Filter</button>
+                    </div>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="row g-3 mb-4">
+                    <!-- Visits -->
+                    <div class="col-md-3">
+                        <div class="stats-card">
+                            <div class="card-header-stats">
+                                <span class="label">Visits</span>
+                                <div class="icon-box visits">
+                                    <i class="fa-solid fa-chart-line"></i>
+                                </div>
+                            </div>
+                            <div class="value">$20,990.12</div>
+                            <div class="trend up">
+                                <i class="fa-solid fa-arrow-up"></i> $13,901.52 <span class="text-muted">Prior
+                                    Year</span>
+                            </div>
+                            <div class="sparkline visits-spark">
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Claims -->
+                    <div class="col-md-3">
+                        <div class="stats-card">
+                            <div class="card-header-stats">
+                                <span class="label">Claims</span>
+                                <div class="icon-box claims">
+                                    <i class="fa-solid fa-hospital"></i>
+                                </div>
+                            </div>
+                            <div class="value">$23,634.00</div>
+                            <div class="trend down">
+                                <i class="fa-solid fa-arrow-down"></i> -$5,229.46 <span class="text-muted">Prior
+                                    Year</span>
+                            </div>
+                            <div class="sparkline claims-spark">
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Payments -->
+                    <div class="col-md-3">
+                        <div class="stats-card">
+                            <div class="card-header-stats">
+                                <span class="label">Payments</span>
+                                <div class="icon-box payments">
+                                    <i class="fa-solid fa-money-bill-wave"></i>
+                                </div>
+                            </div>
+                            <div class="value">$20,990.12</div>
+                            <div class="trend up">
+                                <i class="fa-solid fa-arrow-up"></i> $13,901.52 <span class="text-muted">Prior
+                                    Year</span>
+                            </div>
+                            <div class="sparkline payments-spark">
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Account Receivable -->
+                    <div class="col-md-3">
+                        <div class="stats-card">
+                            <div class="card-header-stats">
+                                <span class="label">Account Receivable</span>
+                                <div class="icon-box ar">
+                                    <i class="fa-solid fa-money-bill-trend-up"></i>
+                                </div>
+                            </div>
+                            <div class="value">$23,459.00</div>
+                            <div class="trend up">
+                                <i class="fa-solid fa-arrow-up"></i> $21,372.04 <span class="text-muted">Prior
+                                    Year</span>
+                            </div>
+                            <div class="sparkline ar-spark">
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                                <div class="bar" style="height: 60%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts Row 1 -->
+                <div class="row g-3 mb-3">
+                    <div class="col-md-6">
+                        <div class="chart-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h5 class="chart-title">Patient Visits</h5>
+                                <div class="chart-toggle">
+                                    <button class="toggle-btn active">Both</button>
+                                    <button class="toggle-btn">Billable</button>
+                                    <button class="toggle-btn">Non-Billable</button>
+                                    <!-- <button class="toggle-btn-icon"><i class="bi bi-filter"></i></button> -->
+                                </div>
+                            </div>
+                            <div class="chart-container">
+                                <div class="y-axis-title">No.of Appointments</div>
+                                <canvas id="visitsChart"></canvas>
+                                <div class="chart-total">$20,990.12</div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="chart-card chart-card-cyan h-100">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h5 class="chart-title">Payments</h5>
+                            </div>
+                            <div class="chart-container donut-container">
+                                <div style="position: relative; width: 180px; height: 180px; flex-shrink: 0;">
+                                    <canvas id="paymentsChart"></canvas>
+                                    <div class="donut-center">
+                                        <div class="donut-label">Amount</div>
+                                    </div>
+                                </div>
+                                <div class="donut-legend-custom">
+                                    <div class="legend-item-custom">
+                                        <div class="legend-color"
+                                            style="background: #526BE8; border: 2px solid #1a202c; border-radius: 4px;">
+                                        </div>
+                                        <span>Claim Date</span>
+                                    </div>
+                                    <div class="legend-item-custom">
+                                        <div class="legend-color"
+                                            style="background: #A05ACE; border: 2px solid #1a202c; border-radius: 4px;">
+                                        </div>
+                                        <span>Service Date</span>
+                                    </div>
+                                </div>
+                                <div class="chart-total">$20,990.12</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts Row 2 -->
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <div class="chart-card chart-card-cyan">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h5 class="chart-title">Claims</h5>
+                                <div class="chart-toggle">
+                                    <button class="toggle-btn">Both</button>
+                                    <button class="toggle-btn">Insurance</button>
+                                    <button class="toggle-btn active">Patient</button>
+                                    <button class="toggle-btn-icon"><i class="bi bi-filter"></i></button>
+                                </div>
+                            </div>
+                            <div class="chart-container">
+                                <div class="y-axis-title">Amount</div>
+                                <canvas id="claimsChart"></canvas>
+                                <div class="chart-total">$23,634.00</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="chart-card chart-card-cyan">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h5 class="chart-title">Account Receivable</h5>
+                                <div class="chart-toggle">
+                                    <button class="toggle-btn active">Both</button>
+                                    <button class="toggle-btn">Insurance</button>
+                                    <button class="toggle-btn">Patient</button>
+                                    <!-- <button class="toggle-btn-icon"><i class="bi bi-filter"></i></button> -->
+                                </div>
+                            </div>
+                            <div class="chart-total ar-total-box">$23,459.00</div>
+                            <div class="chart-container">
+                                <canvas id="arChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/bootstrap/js/chart.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
